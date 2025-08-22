@@ -1,0 +1,18 @@
+﻿@model Machine_Test.Models.Category
+
+<h2>Category Details</h2>
+
+<div class="card shadow p-4">
+    <dl class="row">
+        <dt class="col-sm-3">Category Id</dt>
+        <dd class="col-sm-9">@Model.CategoryId</dd>
+
+        <dt class="col-sm-3">Category Name</dt>
+        <dd class="col-sm-9">@Model.CategoryName</dd>
+    </dl>
+
+    <div>
+        <a asp-action="Edit" asp-route-id="@Model.CategoryId" class="btn btn-warning">Edit</a>
+        <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+    </div>
+</div>

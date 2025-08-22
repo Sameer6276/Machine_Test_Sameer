@@ -1,0 +1,39 @@
+﻿# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build output
+bin/
+obj/
+[Bb]uild/
+publish/
+
+# Logs
+*.log
+
+# Databases
+*.mdf
+*.ldf
+*.db
+
+# EF Migrations Snapshot backup (optional)
+Migrations/
+
+# Local settings - do not commit secrets
+appsettings.Development.json
+secrets.json
+
+# Libman / Node (if you don’t want to push external libs)
+wwwroot/lib/
+node_modules/
+
+# Rider / JetBrains IDE
+.idea/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Test results
+TestResults/

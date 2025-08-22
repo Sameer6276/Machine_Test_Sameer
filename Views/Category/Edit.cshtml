@@ -1,0 +1,20 @@
+﻿@model Machine_Test.Models.Category
+
+<h2>Edit Category</h2>
+
+<form asp-action="Edit" class="mt-3">
+    <input type="hidden" asp-for="CategoryId" />
+
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+    <!-- Category Name -->
+    <div class="form-group mb-3">
+        <label asp-for="CategoryName" class="form-label"></label>
+        <input asp-for="CategoryName" class="form-control" placeholder="Update category name" />
+        <span asp-validation-for="CategoryName" class="text-danger"></span>
+    </div>
+
+    <!-- Submit / Cancel buttons -->
+    <button type="submit" class="btn btn-success">Update</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>
